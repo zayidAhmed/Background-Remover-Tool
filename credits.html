@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Credits and licences · ImageForge</title>
+    <meta
+      name="description"
+      content="The open-source models, software, typefaces and photos behind ImageForge, with their licences."
+    />
+    <link rel="canonical" href="https://imageforge.example/credits.html" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#faf6ef" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1c1814" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script type="module" src="/src/legal.ts"></script>
+  </head>
+  <body class="scope-paper">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="site-header__inner wrap">
+        <a class="wordmark" href="/" aria-label="ImageForge home">
+          <svg class="wordmark__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <rect width="32" height="32" rx="8" class="wordmark__tile" />
+            <path d="M8 24 24 8v16Z" class="wordmark__cut" />
+            <circle cx="11" cy="11" r="2.5" class="wordmark__spark" />
+          </svg>
+          <span>Image<span class="wordmark__accent">Forge</span></span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <ul class="site-nav__list">
+            <li><a href="/#how">How it works</a></li>
+            <li><a href="/#features">Features</a></li>
+            <li><a href="/#privacy">Privacy</a></li>
+            <li><a href="/#faq">FAQ</a></li>
+          </ul>
+        </nav>
+        <button
+          id="theme-toggle"
+          class="theme-toggle"
+          type="button"
+          aria-label="Toggle colour theme"
+        >
+          <svg
+            class="theme-toggle__icon theme-toggle__icon--system"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <circle cx="12" cy="12" r="8" />
+            <path d="M12 4a8 8 0 0 1 0 16Z" class="theme-toggle__fill" />
+          </svg>
+          <svg
+            class="theme-toggle__icon theme-toggle__icon--light"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+            />
+          </svg>
+          <svg
+            class="theme-toggle__icon theme-toggle__icon--dark"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="main" class="legal">
+      <div class="wrap legal__inner">
+        <p class="kicker"><span class="kicker__num">Credits</span> Legal</p>
+        <h1 class="legal__title">Credits and licences</h1>
+        <p class="legal__updated">Last updated 27 November 2026</p>
+        <div class="prose">
+          <h2>The AI model</h2>
+          <ul class="credit-list">
+            <li class="credit">
+              <span class="credit__name"
+                ><a href="https://github.com/ZhengPeng7/BiRefNet" rel="noopener">BiRefNet</a>
+                <span class="credit__licence">MIT</span></span
+              >
+              <span class="credit__meta"
+                >Bilateral Reference for High-Resolution Dichotomous Image Segmentation, by Peng
+                Zheng, Dehong Gao, Deng-Ping Fan, Li Liu, Jorma Laaksonen, Wanli Ouyang and Nicu
+                Sebe (CAAI AIR, 2024).</span
+              >
+            </li>
+            <li class="credit">
+              <span class="credit__name"
+                >Fast tier:
+                <a
+                  href="https://huggingface.co/jiabins0303/birefnet-lite-1024-webgpu/tree/1ad01cef0f4101a285c5a3e0bd7f15597d93403f"
+                  rel="noopener"
+                  >jiabins0303/birefnet-lite-1024-webgpu</a
+                >
+                @ <code>1ad01ce</code> <span class="credit__licence">MIT</span></span
+              >
+              <span class="credit__meta"
+                >BiRefNet Lite at 1024 px, graph-patched to run on WebGPU in the browser.</span
+              >
+            </li>
+            <li class="credit">
+              <span class="credit__name"
+                >Pro tier:
+                <a
+                  href="https://huggingface.co/wonfy/BiRefNet-ONNX-webgpu/tree/041c6b25157431ac09634955246726ea2614fd0f"
+                  rel="noopener"
+                  >wonfy/BiRefNet-ONNX-webgpu</a
+                >
+                @ <code>041c6b2</code> <span class="credit__licence">MIT</span></span
+              >
+              <span class="credit__meta"
+                >Full BiRefNet (Swin-L) at 1024 px, graph-patched to run on WebGPU in the
+                browser.</span
+              >
+            </li>
+            <li class="credit">
+              <span class="credit__name"
+                >Compatible tier:
+                <a
+                  href="https://huggingface.co/studioludens/birefnet-lite-512/tree/962e67969ec6acec9c19fab76acee4f5e22e990c"
+                  rel="noopener"
+                  >studioludens/birefnet-lite-512</a
+                >
+                @ <code>962e679</code> <span class="credit__licence">MIT</span></span
+              >
+              <span class="credit__meta"
+                >BiRefNet Lite at 512 px for WebAssembly (fp16 and fp32 files).</span
+              >
+            </li>
+          </ul>
+          <p class="note">
+            <strong>A note on training data.</strong> The BiRefNet weights are released under the
+            MIT licence. BiRefNet was trained on public segmentation datasets including DIS5K, whose
+            terms restrict commercial use of the dataset itself. How that affects the use of a
+            model's output is not settled. If you plan significant commercial use, consider seeking
+            your own advice. This note is not legal advice.
+          </p>
+
+          <h2>Software</h2>
+          <ul class="credit-list">
+            <li class="credit">
+              <span class="credit__name"
+                ><a href="https://onnxruntime.ai/" rel="noopener">ONNX Runtime Web</a>
+                <span class="credit__licence">MIT</span></span
+              >
+              <span class="credit__meta"
+                >Runs the model in the browser with WebGPU and multithreaded WebAssembly. &copy;
+                Microsoft Corporation.</span
+              >
+            </li>
+            <li class="credit">
+              <span class="credit__name"
+                ><a href="https://react.dev/" rel="noopener">React</a>
+                <span class="credit__licence">MIT</span></span
+              >
+              <span class="credit__meta">&copy; Meta Platforms, Inc. and affiliates.</span>
+            </li>
+            <li class="credit">
+              <span class="credit__name"
+                ><a href="https://github.com/pmndrs/zustand" rel="noopener">zustand</a>
+                <span class="credit__licence">MIT</span></span
+              >
+              <span class="credit__meta">App state management.</span>
+            </li>
+            <li class="credit">
+              <span class="credit__name"
+                ><a href="https://github.com/101arrowz/fflate" rel="noopener">fflate</a>
+                <span class="credit__licence">MIT</span></span
+              >
+              <span class="credit__meta">Builds batch ZIP downloads in the browser.</span>
+            </li>
+            <li class="credit">
+              <span class="credit__name"
+                ><a href="https://github.com/Daninet/hash-wasm" rel="noopener">hash-wasm</a>
+                <span class="credit__licence">MIT</span></span
+              >
+              <span class="credit__meta">Streaming SHA-256 verification of model downloads.</span>
+            </li>
+            <li class="credit">
+              <span class="credit__name"
+                ><a href="https://github.com/jakearchibald/idb-keyval" rel="noopener">idb-keyval</a>
+                <span class="credit__licence">Apache-2.0</span></span
+              >
+              <span class="credit__meta">Local history storage in IndexedDB.</span>
+            </li>
+            <li class="credit">
+              <span class="credit__name"
+                ><a href="https://lucide.dev/" rel="noopener">Lucide</a>
+                <span class="credit__licence">ISC</span></span
+              >
+              <span class="credit__meta">Interface icons.</span>
+            </li>
+            <li class="credit">
+              <span class="credit__name"
+                ><a href="https://github.com/hoppergee/heic-to" rel="noopener">heic-to</a> with
+                <a href="https://github.com/strukturag/libheif" rel="noopener">libheif</a>
+                <span class="credit__licence">LGPL-3.0</span></span
+              >
+              <span class="credit__meta"
+                >Decodes iPhone HEIC photos. It is loaded as a separate, unmodified script chunk
+                only when you open a HEIC file, so it can be replaced independently, as the LGPL
+                requires. Its source code is available from the linked projects.</span
+              >
+            </li>
+          </ul>
+
+          <h2>Typefaces</h2>
+          <ul class="credit-list">
+            <li class="credit">
+              <span class="credit__name"
+                ><a href="https://github.com/ateliertriay/bricolage" rel="noopener"
+                  >Bricolage Grotesque</a
+                >
+                <span class="credit__licence">OFL-1.1</span></span
+              >
+              <span class="credit__meta">By Mathieu Triay. Display type.</span>
+            </li>
+            <li class="credit">
+              <span class="credit__name"
+                ><a href="https://vercel.com/font" rel="noopener">Geist</a>
+                <span class="credit__licence">OFL-1.1</span></span
+              >
+              <span class="credit__meta">By Vercel. Interface type.</span>
+            </li>
+          </ul>
+
+          <h2>Sample photos</h2>
+          <p>
+            The example images are from Wikimedia Commons, released into the public domain or under
+            CC0. No attribution is required; we credit them anyway.
+          </p>
+          <ul class="credit-list">
+            <li class="credit">
+              <span class="credit__name"
+                ><a
+                  href="https://commons.wikimedia.org/wiki/File:Smiling_woman_pink_shirt_(cropped).jpg"
+                  rel="noopener"
+                  >Smiling woman pink shirt (cropped)</a
+                >
+                <span class="credit__licence">CC0</span></span
+              >
+              <span class="credit__meta">Portrait sample.</span>
+            </li>
+            <li class="credit">
+              <span class="credit__name"
+                ><a
+                  href="https://commons.wikimedia.org/wiki/File:Red_sports_coupe_car.jpg"
+                  rel="noopener"
+                  >Red sports coupe car</a
+                >
+                <span class="credit__licence">Public domain</span></span
+              >
+              <span class="credit__meta">Car sample.</span>
+            </li>
+            <li class="credit">
+              <span class="credit__name"
+                ><a
+                  href="https://commons.wikimedia.org/wiki/File:Dog_on_Sandy_Beach_by_Lake_in_Atlanta.jpg"
+                  rel="noopener"
+                  >Dog on Sandy Beach by Lake in Atlanta</a
+                >
+                <span class="credit__licence">CC0</span></span
+              >
+              <span class="credit__meta">Dog sample.</span>
+            </li>
+            <li class="credit">
+              <span class="credit__name"
+                ><a
+                  href="https://commons.wikimedia.org/wiki/File:Pexels-krysten-merriman-20787.jpg"
+                  rel="noopener"
+                  >Pexels-krysten-merriman-20787</a
+                >
+                <span class="credit__licence">CC0</span></span
+              >
+              <span class="credit__meta">Cat sample.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner wrap">
+        <div class="site-footer__brand">
+          <a class="wordmark" href="/" aria-label="ImageForge home">
+            <svg class="wordmark__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+              <rect width="32" height="32" rx="8" class="wordmark__tile" />
+              <path d="M8 24 24 8v16Z" class="wordmark__cut" />
+              <circle cx="11" cy="11" r="2.5" class="wordmark__spark" />
+            </svg>
+            <span>Image<span class="wordmark__accent">Forge</span></span>
+          </a>
+          <p>Professional background removal that runs on your device.</p>
+        </div>
+        <nav class="site-footer__nav" aria-label="Footer">
+          <ul>
+            <li><a href="/privacy.html">Privacy</a></li>
+            <li><a href="/terms.html">Terms</a></li>
+            <li><a href="/credits.html" aria-current="page">Credits</a></li>
+          </ul>
+        </nav>
+        <p class="site-footer__fine">
+          &copy; <span data-year>2026</span> ImageForge. Powered by BiRefNet (MIT) and ONNX Runtime
+          Web.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

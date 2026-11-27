@@ -1,0 +1,209 @@
+/* Inspector panel content shared by refine / background / effects / canvas / export. */
+
+.stack {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.buttonRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(84px, 1fr));
+  gap: var(--space-2);
+}
+
+.note {
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+  line-height: 1.45;
+}
+
+.warning {
+  padding: var(--space-2) var(--space-3);
+  border-left: 2px solid var(--warning);
+  border-radius: 0 var(--radius-tool) var(--radius-tool) 0;
+  background: oklch(from var(--warning) l c h / 0.08);
+  color: var(--text-soft);
+  font-size: var(--text-xs);
+  line-height: 1.45;
+}
+
+.modelRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--surface-3);
+  color: var(--text-soft);
+  font-size: var(--text-sm);
+}
+
+.modelRow > span {
+  flex: 1;
+}
+
+.modelRow strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.modelRow svg {
+  color: var(--ember);
+}
+
+/* Colour swatches */
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--space-2);
+}
+
+.swatch,
+.gradient {
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 1px oklch(100% 0 0 / 0.14);
+  cursor: pointer;
+  transition: transform var(--duration-fast) var(--ease-out-expo);
+}
+
+.gradient {
+  aspect-ratio: 4 / 3;
+}
+
+.swatch:hover,
+.gradient:hover {
+  transform: scale(1.06);
+}
+
+.swatch[aria-pressed='true'],
+.gradient[aria-pressed='true'] {
+  box-shadow:
+    0 0 0 2px var(--surface),
+    0 0 0 4px var(--ember);
+}
+
+.swatch:focus-visible,
+.gradient:focus-visible,
+.preset:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+.gradients {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-2);
+}
+
+.colorField {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 4px 10px 4px 4px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-control);
+  color: var(--text-soft);
+  font: 500 var(--text-xs) / 1 var(--font-ui);
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+
+.colorField input {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  cursor: pointer;
+}
+
+.colorField input::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.colorField input::-webkit-color-swatch {
+  border: 0;
+  border-radius: 6px;
+  box-shadow: inset 0 0 0 1px oklch(100% 0 0 / 0.2);
+}
+
+.colorField:focus-within {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Canvas presets */
+.presets {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+}
+
+.preset {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: var(--space-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--surface-3);
+  color: var(--text-soft);
+  font: 500 var(--text-xs) / 1.2 var(--font-ui);
+  text-align: left;
+  cursor: pointer;
+  transition:
+    border-color var(--duration-fast),
+    background-color var(--duration-fast);
+}
+
+.preset:hover {
+  background: var(--control);
+  color: var(--text);
+}
+
+.preset[aria-pressed='true'] {
+  border-color: var(--ember);
+  color: var(--text);
+  background: oklch(from var(--ember) l c h / 0.1);
+}
+
+.presetShape {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+}
+
+.presetShape > span {
+  border: 1.5px solid currentColor;
+  border-radius: 3px;
+}
+
+.presetShape > span[data-original='true'] {
+  border-style: dashed;
+}
+
+.outputSize {
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+}
+
+.outputSize strong {
+  color: var(--text);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}

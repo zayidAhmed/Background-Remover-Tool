@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "mirrorBase": "/models/",
+  "models": [
+    {
+      "id": "fast",
+      "label": "Fast",
+      "description": "BiRefNet Lite at 1024 px. Sharp edges, quick on most GPUs.",
+      "repo": "jiabins0303/birefnet-lite-1024-webgpu",
+      "revision": "1ad01cef0f4101a285c5a3e0bd7f15597d93403f",
+      "file": "onnx/model_fp16.onnx",
+      "mirrorFile": "birefnet-lite-1024-fp16-40598960.onnx",
+      "size": 114834127,
+      "sha256": "4059896039dfccb0f15b9080ff06d11d90e499449bb045e797055eb8901cf5f4",
+      "resolution": 1024,
+      "backends": ["webgpu"]
+    },
+    {
+      "id": "pro",
+      "label": "Pro",
+      "description": "Full BiRefNet (Swin-L) at 1024 px. Best detail on hair and complex edges.",
+      "repo": "wonfy/BiRefNet-ONNX-webgpu",
+      "revision": "041c6b25157431ac09634955246726ea2614fd0f",
+      "file": "onnx/model_fp16.onnx",
+      "mirrorFile": "birefnet-full-1024-fp16-f5a69905.onnx",
+      "size": 520175713,
+      "sha256": "f5a69905dd90e6592a8030d3f7d1701d3c8c6bb840515691b2f7aab2e3d4bfd6",
+      "resolution": 1024,
+      "backends": ["webgpu"]
+    },
+    {
+      "id": "compatible",
+      "label": "Compatible",
+      "description": "BiRefNet Lite at 512 px. Runs on any modern browser, no GPU needed.",
+      "repo": "studioludens/birefnet-lite-512",
+      "revision": "962e67969ec6acec9c19fab76acee4f5e22e990c",
+      "file": "onnx/model_fp16.onnx",
+      "mirrorFile": "birefnet-lite-512-fp16-eff9216b.onnx",
+      "size": 98484532,
+      "sha256": "eff9216bb2f9d3f023d9c2b7196845a7485739ab1f231593633e4d2344ffc516",
+      "resolution": 512,
+      "backends": ["webgpu", "wasm"]
+    },
+    {
+      "id": "compatible-fp32",
+      "label": "Compatible (fp32)",
+      "description": "BiRefNet Lite at 512 px, full precision. CPU fallback if fp16 is unsupported.",
+      "repo": "studioludens/birefnet-lite-512",
+      "revision": "962e67969ec6acec9c19fab76acee4f5e22e990c",
+      "file": "onnx/model.onnx",
+      "mirrorFile": "birefnet-lite-512-fp32-1cb0fb36.onnx",
+      "size": 191877254,
+      "sha256": "1cb0fb360dadd15af77c639085d77a9df67db0c64315560c3de005f676345ac2",
+      "resolution": 512,
+      "backends": ["wasm"]
+    }
+  ]
+}

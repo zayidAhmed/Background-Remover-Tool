@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+deploy/models/
+public/ort/
+test-results/
+playwright-report/
+blob-report/
+.vite/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+tools/model-patch/.venv/
+tools/model-patch/node_modules/

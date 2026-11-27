@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>spike: running</title>
+    <style>
+      body { font: 14px/1.4 system-ui, sans-serif; margin: 16px; background: #fafafa; }
+      .row { display: flex; gap: 12px; flex-wrap: wrap; }
+      canvas { max-width: 640px; border: 1px solid #ccc; }
+      #cutout { background: repeating-conic-gradient(#ddd 0 25%, #fff 0 50%) 0 0 / 16px 16px; }
+      pre { background: #111; color: #9f9; padding: 8px; white-space: pre-wrap; }
+    </style>
+  </head>
+  <body>
+    <h1>ImageForge model spike</h1>
+    <div class="row"><canvas id="mask"></canvas><canvas id="cutout"></canvas></div>
+    <pre id="log"></pre>
+    <pre id="results"></pre>
+    <script type="module" src="./spike.ts"></script>
+  </body>
+</html>

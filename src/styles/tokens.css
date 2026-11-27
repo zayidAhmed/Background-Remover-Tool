@@ -1,0 +1,156 @@
+/*
+ * ImageForge design tokens.
+ * Direction: Swiss/International editorial with a molten-ember accent.
+ *  - Landing: warm paper, ink, ember.
+ *  - Studio: chroma-free graphite so photo colours read accurately, ember for primary actions.
+ */
+:root {
+  /* Paper & ink (landing, light) */
+  --paper: oklch(97.6% 0.009 80);
+  --paper-sunk: oklch(94.8% 0.012 78);
+  --paper-raised: oklch(99.2% 0.004 80);
+  --ink: oklch(19% 0.012 55);
+  --ink-soft: oklch(36% 0.012 55);
+  --ink-muted: oklch(50% 0.01 60);
+  --rule: oklch(86% 0.012 72);
+  --rule-strong: oklch(74% 0.014 68);
+
+  /* Ember accent */
+  --ember: oklch(65% 0.195 40);
+  --ember-strong: oklch(57% 0.2 36);
+  --ember-deep: oklch(44% 0.16 34);
+  --ember-glow: oklch(82% 0.14 62);
+  --ember-wash: oklch(93% 0.045 55);
+  --on-ember: oklch(99% 0.005 80);
+
+  /* Studio graphite (neutral, no chroma) */
+  --graphite-0: oklch(14.5% 0 0);
+  --graphite-1: oklch(18.5% 0 0);
+  --graphite-2: oklch(22% 0 0);
+  --graphite-3: oklch(26.5% 0 0);
+  --graphite-4: oklch(32% 0 0);
+  --graphite-5: oklch(42% 0 0);
+  --graphite-text: oklch(93% 0 0);
+  --graphite-text-soft: oklch(76% 0 0);
+  --graphite-text-muted: oklch(60% 0 0);
+
+  /* Semantic */
+  --success: oklch(68% 0.14 152);
+  --warning: oklch(80% 0.15 82);
+  --danger: oklch(60% 0.21 27);
+  --info: oklch(68% 0.11 240);
+  --focus-ring: oklch(72% 0.17 48);
+
+  /* Checkerboard for transparency */
+  --checker-a: oklch(90% 0 0);
+  --checker-b: oklch(99% 0 0);
+  --checker-size: 14px;
+
+  /* Typography */
+  --font-display:
+    'Bricolage Grotesque Variable', 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
+  --font-ui:
+    'Geist Variable', 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --text-2xs: 0.6875rem;
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: clamp(0.95rem, 0.9rem + 0.25vw, 1.0625rem);
+  --text-lg: clamp(1.125rem, 1.05rem + 0.4vw, 1.3rem);
+  --text-xl: clamp(1.4rem, 1.2rem + 0.9vw, 1.9rem);
+  --text-2xl: clamp(1.9rem, 1.4rem + 2vw, 3rem);
+  --text-3xl: clamp(2.4rem, 1.5rem + 3.6vw, 4.6rem);
+  --text-hero: clamp(3rem, 0.8rem + 7.2vw, 8.25rem);
+  --leading-tight: 0.92;
+  --leading-snug: 1.15;
+  --leading-body: 1.55;
+  --tracking-display: -0.035em;
+  --tracking-caps: 0.12em;
+
+  /* Spacing rhythm (not uniform on purpose) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 72px;
+  --space-section: clamp(4.5rem, 3rem + 6vw, 10rem);
+  --gutter: clamp(1rem, 0.5rem + 2.4vw, 2.5rem);
+  --measure: 62ch;
+
+  /* Radii: tools are tight, surfaces are soft */
+  --radius-tool: 6px;
+  --radius-control: 10px;
+  --radius-card: 20px;
+  --radius-sheet: 28px;
+  --radius-pill: 999px;
+
+  /* Depth */
+  --shadow-paper:
+    0 1px 0 oklch(100% 0 0 / 0.7) inset, 0 1px 2px oklch(30% 0.02 60 / 0.08),
+    0 12px 32px -12px oklch(30% 0.03 50 / 0.22);
+  --shadow-lift: 0 2px 4px oklch(25% 0.02 50 / 0.08), 0 24px 60px -18px oklch(30% 0.05 45 / 0.35);
+  --shadow-studio: 0 1px 0 oklch(100% 0 0 / 0.04) inset, 0 18px 40px -16px oklch(0% 0 0 / 0.7);
+  --glow-ember: 0 0 0 1px oklch(65% 0.195 40 / 0.5), 0 8px 28px -6px oklch(65% 0.195 40 / 0.55);
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 140ms;
+  --duration-normal: 260ms;
+  --duration-slow: 520ms;
+
+  /* Layout */
+  --header-height: 64px;
+  --studio-header: 56px;
+  --studio-rail: 56px;
+  --studio-inspector: 336px;
+  --studio-filmstrip: 88px;
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --paper: oklch(17% 0.01 60);
+    --paper-sunk: oklch(14% 0.01 60);
+    --paper-raised: oklch(21% 0.012 60);
+    --ink: oklch(95% 0.008 80);
+    --ink-soft: oklch(84% 0.01 75);
+    --ink-muted: oklch(68% 0.01 70);
+    --rule: oklch(30% 0.012 60);
+    --rule-strong: oklch(40% 0.014 60);
+    --ember-wash: oklch(28% 0.06 40);
+    --shadow-paper: 0 1px 0 oklch(100% 0 0 / 0.05) inset, 0 16px 40px -16px oklch(0% 0 0 / 0.7);
+    --shadow-lift: 0 24px 60px -18px oklch(0% 0 0 / 0.8);
+    --checker-a: oklch(30% 0 0);
+    --checker-b: oklch(38% 0 0);
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme='dark'] {
+  --paper: oklch(17% 0.01 60);
+  --paper-sunk: oklch(14% 0.01 60);
+  --paper-raised: oklch(21% 0.012 60);
+  --ink: oklch(95% 0.008 80);
+  --ink-soft: oklch(84% 0.01 75);
+  --ink-muted: oklch(68% 0.01 70);
+  --rule: oklch(30% 0.012 60);
+  --rule-strong: oklch(40% 0.014 60);
+  --ember-wash: oklch(28% 0.06 40);
+  --shadow-paper: 0 1px 0 oklch(100% 0 0 / 0.05) inset, 0 16px 40px -16px oklch(0% 0 0 / 0.7);
+  --shadow-lift: 0 24px 60px -18px oklch(0% 0 0 / 0.8);
+  --checker-a: oklch(30% 0 0);
+  --checker-b: oklch(38% 0 0);
+  color-scheme: dark;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-normal: 0ms;
+    --duration-slow: 0ms;
+  }
+}

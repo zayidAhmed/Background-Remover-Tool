@@ -1,0 +1,137 @@
+.region {
+  position: fixed;
+  right: var(--space-4);
+  bottom: var(--space-4);
+  z-index: 1100;
+  display: grid;
+  gap: var(--space-2);
+  width: min(380px, calc(100vw - 2 * var(--space-4)));
+  pointer-events: none;
+}
+
+.stack {
+  display: grid;
+  gap: var(--space-2);
+  padding: 0;
+  list-style: none;
+}
+
+.stack:empty {
+  display: none;
+}
+
+.toast {
+  --accent: var(--info);
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr auto auto;
+  align-items: start;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-3) var(--space-3) var(--space-4);
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  border-radius: 14px;
+  background: oklch(from var(--graphite-2) l c h / 0.96);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--shadow-studio);
+  color: var(--text);
+  pointer-events: auto;
+  animation: rise var(--duration-slow) var(--ease-out-expo);
+}
+
+/* A thin heat bar on the leading edge carries the semantic colour. */
+.toast::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3px;
+  background: var(--accent);
+}
+
+.toast[data-kind='success'] {
+  --accent: var(--success);
+}
+
+.toast[data-kind='warning'] {
+  --accent: var(--warning);
+}
+
+.toast[data-kind='error'] {
+  --accent: var(--danger);
+}
+
+.icon {
+  margin-top: 1px;
+  color: var(--accent);
+}
+
+.body {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.title {
+  font: 600 var(--text-sm) / 1.35 var(--font-ui);
+}
+
+.message {
+  color: var(--text-soft);
+  font-size: var(--text-xs);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.action {
+  align-self: center;
+  padding: 6px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-tool);
+  background: var(--control);
+  color: var(--text);
+  font: 600 var(--text-xs) / 1 var(--font-ui);
+  cursor: pointer;
+}
+
+.action:hover {
+  background: var(--control-hover);
+}
+
+.close {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.close:hover {
+  background: var(--control);
+  color: var(--text);
+}
+
+.action:focus-visible,
+.close:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+}
+
+@media (max-width: 640px) {
+  .region {
+    right: var(--space-3);
+    left: var(--space-3);
+    bottom: var(--space-3);
+    width: auto;
+  }
+}

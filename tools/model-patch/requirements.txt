@@ -1,0 +1,8 @@
+# Offline model-patch toolchain (Python 3.14, Windows/Linux/macOS wheels available).
+# Install into tools/model-patch/.venv:  python -m pip install -r tools/model-patch/requirements.txt
+onnx==1.23.2
+onnxruntime==1.32.0
+onnxconverter-common==1.16.0
+numpy==2.5.5
+pillow==13.0.0
+protobuf==7.36.2

@@ -1,0 +1,38 @@
+/*
+ * Semantic surface scopes. UI primitives only use these variables, so the same components
+ * render correctly on the warm landing "paper" and inside the graphite studio.
+ */
+.scope-paper {
+  --surface: var(--paper-raised);
+  --surface-2: var(--paper-sunk);
+  --surface-3: var(--paper);
+  --text: var(--ink);
+  --text-soft: var(--ink-soft);
+  --text-muted: var(--ink-muted);
+  --line: var(--rule);
+  --line-strong: var(--rule-strong);
+  --control: var(--paper-sunk);
+  --control-hover: oklch(from var(--paper-sunk) calc(l - 0.03) c h);
+  --control-active: var(--ink);
+  --on-control-active: var(--paper);
+  --track: var(--rule);
+  color: var(--text);
+}
+
+.scope-studio {
+  --surface: var(--graphite-1);
+  --surface-2: var(--graphite-2);
+  --surface-3: var(--graphite-0);
+  --text: var(--graphite-text);
+  --text-soft: var(--graphite-text-soft);
+  --text-muted: var(--graphite-text-muted);
+  --line: oklch(100% 0 0 / 0.08);
+  --line-strong: oklch(100% 0 0 / 0.16);
+  --control: var(--graphite-3);
+  --control-hover: var(--graphite-4);
+  --control-active: var(--graphite-text);
+  --on-control-active: var(--graphite-0);
+  --track: var(--graphite-4);
+  color: var(--text);
+  color-scheme: dark;
+}

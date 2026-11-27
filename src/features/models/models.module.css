@@ -1,0 +1,151 @@
+.list {
+  display: grid;
+  gap: var(--space-3);
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface-3);
+}
+
+.item[data-active='true'] {
+  border-color: oklch(from var(--ember) l c h / 0.6);
+  background:
+    linear-gradient(160deg, oklch(from var(--ember) l c h / 0.08), transparent 60%),
+    var(--surface-3);
+}
+
+.itemHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.name {
+  font: 650 var(--text-base) / 1.2 var(--font-display);
+}
+
+.chip,
+.chipAccent {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px 7px;
+  border-radius: var(--radius-pill);
+  background: var(--control);
+  color: var(--text-soft);
+  font: 650 0.625rem / 1 var(--font-ui);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.chipAccent {
+  background: oklch(from var(--ember) l c h / 0.18);
+  color: var(--ember-glow);
+}
+
+.description {
+  color: var(--text-soft);
+  font-size: var(--text-sm);
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+  padding: var(--space-2) 0;
+}
+
+.facts dt {
+  color: var(--text-muted);
+  font-size: var(--text-2xs);
+  letter-spacing: var(--tracking-caps);
+  text-transform: uppercase;
+}
+
+.facts dd {
+  margin-top: 2px;
+  font-size: var(--text-sm);
+  font-weight: 550;
+  font-variant-numeric: tabular-nums;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.storage {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-radius: 12px;
+  background: var(--surface-2);
+  color: var(--text-soft);
+  font-size: var(--text-xs);
+  line-height: 1.45;
+}
+
+.storage > span {
+  flex: 1 1 220px;
+}
+
+.storage svg {
+  color: var(--text-muted);
+}
+
+/* System check */
+.checks {
+  display: grid;
+  gap: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.check {
+  display: grid;
+  grid-template-columns: 20px 1fr auto;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) 0;
+  border-bottom: 1px solid var(--line);
+  font-size: var(--text-sm);
+}
+
+.check:last-child {
+  border-bottom: 0;
+}
+
+.check[data-ok='true'] svg {
+  color: var(--success);
+}
+
+.check[data-ok='false'] svg {
+  color: var(--warning);
+}
+
+.checkValue {
+  color: var(--text-soft);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.checkLabel {
+  display: grid;
+  gap: 2px;
+}
+
+.checkHint {
+  color: var(--text-muted);
+  font-size: var(--text-xs);
+}
